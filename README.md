@@ -8,7 +8,7 @@ https://rosalind.info/users/dmatsui37/
 ## Bioinformatics Stronghold
 酵素配列の最適化につながりそうな問題を解いた。  
 ### 基本8問
-- DNA(塩基を数える)、RNA(転写)、REVC(逆相補鎖): 最初の3問
+- DNA(塩基を数える)、RNA(転写)、REVC(逆相補鎖): Rosalindの最初に解く3問
 - GC(GC含量): FASTAを読む。
 - HAMM(ハミング距離): 2本の配列の違いを数えるアライメントの前段階。
 - PROT(翻訳): コドン表でRNAをタンパク質に直す。
